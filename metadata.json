@@ -1,0 +1,6 @@
+{
+  "name": "Expensio",
+  "description": "Track Smarter. Spend Better. A private, offline-first personal expense tracker with custom PIN encryption, interactive charts, and monthly comparisons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
